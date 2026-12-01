@@ -2,8 +2,10 @@
 
 An interactive, zero-build world geography & atlas quiz game built with **Leaflet.js** and **Esri ArcGIS** map tiles. Test your spatial precision across **500 curated cities** worldwide and in India through three distinct game modes.
 
+**🎮 [Play Live Demo](https://geo-master.pages.dev/)**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-geo--master.pages.dev-10b981?logo=cloudflarepages&logoColor=white)](https://geo-master.pages.dev/)
 [![Repository](https://img.shields.io/badge/GitHub-Geo--Master-0f172a?logo=github)](https://github.com/akshdeepsingh7/Geo-Master)
-[![Static Site](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-10b981)](#tech-stack)
 [![Cities](https://img.shields.io/badge/Cities-500-3b82f6)](#city-dataset)
 
 ---
