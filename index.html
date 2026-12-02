@@ -1944,6 +1944,9 @@
             };
             const closeLeaderboard = () => {
                 dom.leaderboardOverlay.classList.remove('visible');
+                if (!dom.startScreen.classList.contains('visible')) {
+                    setTimeout(() => dom.startScreen.classList.add('visible'), 100);
+                }
             };
 
             dom.leaderboardButton.addEventListener('click', openLeaderboard);
